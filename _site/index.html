@@ -8,10 +8,11 @@
     <h1>Loading content...</h1> <!-- A placeholder message while loading -->
 
     <script>
-        // Function to fetch and load the content of /index.html
+        // Load the content from the same directory as this page.
         async function loadContent() {
             try {
-                const response = await fetch('/root.html'); // Fetch the content of /index.html
+                const response = await fetch('./root.html');
+                if (!response.ok) throw new Error(`HTTP ${response.status}`);
                 const text = await response.text(); // Get the text content
 
                 // Create a new DOM parser
