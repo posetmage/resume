@@ -1,9 +1,9 @@
 # Resume
 
-compile:
+Build the PDF (`_site/Sidney_Lu.pdf`):
 
 ```
-docker compose run --rm compile
+make build
 ```
 
 pdf to png:
